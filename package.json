@@ -1,0 +1,23 @@
+{
+  "name": "nuxt-pdf-tools-starter",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Open-source Nuxt 4 starter with browser-side PDF tools: merge, split, compress, image to PDF, PDF to image. Optional NuxtHub Blob storage.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "nuxt": "^4.7.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.4.0",
+    "vue": "latest",
+    "vue-router": "latest"
+  }
+}
