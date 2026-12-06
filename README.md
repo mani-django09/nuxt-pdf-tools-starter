@@ -12,6 +12,9 @@ A small open-source [Nuxt 4](https://nuxt.com) starter with PDF tools that run *
 
 Optional: store finished files with [NuxtHub Blob](https://hub.nuxt.com/docs/blob) (see below).
 
+**Live demo:** https://nuxt-pdf-tools-starter.netlify.app
+**Tutorial:** [Build browser-only PDF tools in Nuxt 4 (merge, split, compress) with pdf-lib and pdf.js](https://dev.to/binarycalc/build-browser-only-pdf-tools-in-nuxt-4-merge-split-compress-with-pdf-lib-and-pdfjs-1b66)
+
 A larger, production PDF toolkit built on the same ideas is running at [smallpdf.us](https://smallpdf.us).
 
 ## Quick start
